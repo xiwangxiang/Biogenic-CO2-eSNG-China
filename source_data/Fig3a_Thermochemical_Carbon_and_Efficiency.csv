@@ -1,0 +1,5 @@
+pathway,ch4_carbon_share_pct,ccs_carbon_share_pct,vent_carbon_share_pct,specific_energy_input_MWh_per_MWhCH4,lhv_energy_efficiency_pct
+Bio-SNG+CCS (standalone),32.8,60.5,6.7,1.64,60.9
+Coupled Bio-SNG+CCS + e-SNG,93.3,0.0,6.7,1.76,56.8
+Biogenic e-SNG (purified CO2),100.0,0.0,0.0,1.83,54.8
+DAC e-SNG (solid-sorbent DAC),100.0,0.0,0.0,2.09,47.9

@@ -1,0 +1,15 @@
+comparison,bridge_component,delta_2060_TWh_yr
+eSNG-DAC minus No-eSNG,+DAC e-SNG,32.81
+eSNG-DAC minus No-eSNG,-Bio-SNG+CCS,-14.66
+eSNG-DAC minus No-eSNG,Overland pipe imports,-20.33
+eSNG-DAC minus No-eSNG,Saved intermediate gas & net losses,2.18
+eSNG-Bio minus eSNG-DAC,+Bio e-SNG,475.28
+eSNG-Bio minus eSNG-DAC,-DAC e-SNG,-32.81
+eSNG-Bio minus eSNG-DAC,-Bio-SNG+CCS,-424.09
+eSNG-Bio minus eSNG-DAC,+Blended H2,4.14
+eSNG-Bio minus eSNG-DAC,CA->XJ overland pipe,-66.32
+eSNG-Bio minus eSNG-DAC,RU->HLJ overland pipe,-7.02
+eSNG-Bio minus eSNG-DAC,Domestic unconventional & LNG,-4.02
+eSNG-Bio minus eSNG-DAC,Saved SMR feedstock gas,30.23
+eSNG-Bio minus eSNG-DAC,Saved gas-fired power fuel,26.52
+eSNG-Bio minus eSNG-DAC,Additional pipe & UGS losses,-1.91

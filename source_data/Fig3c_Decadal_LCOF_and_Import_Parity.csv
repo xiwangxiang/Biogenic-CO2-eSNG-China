@@ -1,0 +1,5 @@
+milestone_year,co2_shadow_price_eSNG_Bio_USD_t,overland_pipe_parity_lo_USD_MWh,overland_pipe_parity_hi_USD_MWh,coastal_lng_parity_lo_USD_MWh,coastal_lng_parity_hi_USD_MWh,biosng_ccs_net_lcof_USD_MWh,bio_esng_nw_hub_USD_MWh,bio_esng_national_USD_MWh
+2030,7.38,32.49,34.49,47.4,61.49,69.31,59.61,78.9
+2040,24.51,35.95,37.95,50.86,64.95,59.12,52.15,68.2
+2050,42.47,39.58,41.58,54.49,68.58,49.6,46.34,59.48
+2060,58.4,42.8,44.8,57.71,71.8,42.37,47.95,58.27

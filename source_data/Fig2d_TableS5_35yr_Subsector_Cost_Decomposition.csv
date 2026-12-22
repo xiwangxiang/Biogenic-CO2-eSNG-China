@@ -1,0 +1,16 @@
+subsector,undisc_DAC_minus_No_BUSD,undisc_Bio_minus_DAC_BUSD,pv_DAC_minus_No_BUSD,pv_Bio_minus_DAC_BUSD,pv_total_eSNG_DAC_BUSD,pv_total_eSNG_Bio_BUSD
+Variable renewables (wind & solar),3.57,149.27,0.94,46.37,6228.7,6275.07
+Biomass gasification + CCS (Bio-SNG+CCS),-4.06,-111.19,-1.07,-28.36,141.39,113.03
+Electrolytic methanation (e-SNG),4.3,99.78,1.13,30.45,1.13,31.58
+Fossil natural-gas supply & LNG,-6.65,-77.19,-1.75,-27.83,2141.95,2114.12
+Biomass feedstock supply,-5.21,-60.83,-1.37,-17.58,275.68,258.11
+Biomass hydrogen + CCS (BECCS H2),-0.04,-58.9,-0.01,-19.62,84.77,65.16
+"Coal supply, coal power & coal-CCS",-1.19,-57.27,-0.31,-15.84,1688.96,1673.12
+Water electrolysis (ALK/PEM/AEM),-0.17,38.91,-0.05,11.92,111.91,123.83
+Biomass power + CCS (BECCS power),0.0,29.17,0.0,7.76,26.41,34.16
+CO2 transport pipelines & basin injection,-1.77,-18.48,-0.46,-5.18,31.8,26.63
+Electricity & gas/H2 storage,0.54,17.5,0.14,2.92,603.09,606.01
+Direct air capture (all-electric DAC),10.34,-10.33,2.72,-2.72,2.72,0.0
+"Other thermal, nuclear & fuel chains",-0.31,-5.75,-0.08,-1.35,910.97,909.63
+"Power, H2 & natural-gas transmission",-0.01,4.21,0.0,1.28,362.3,363.58
+Total 35-year system cost (2025-2060),-0.67,-61.11,-0.17,-17.77,12611.79,12594.02

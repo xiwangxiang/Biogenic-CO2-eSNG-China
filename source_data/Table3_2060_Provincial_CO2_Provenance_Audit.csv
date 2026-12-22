@@ -1,0 +1,13 @@
+supply_regime,province_group,esng_output_TWh,esng_co2_Mt,local_biosng_co2_Mt,local_beccs_elec_h2_co2_Mt,interprov_co2_inflow_Mt,min_non_local_biosng_Mt,interprov_import_min_Mt,interprov_import_max_Mt
+Type 1: Local Bio-SNG surplus,Xinjiang,105.3,21.27,40.88,0.0,0.0,0.0,0.0,0.0
+Type 1: Local Bio-SNG surplus,Inner Mongolia,101.95,20.59,41.2,0.0,5.51,2.39,2.39,2.51
+Type 1: Local Bio-SNG surplus,Shandong,35.69,7.21,78.32,18.78,43.41,0.0,0.0,5.43
+Type 1: Local Bio-SNG surplus,Gansu,23.25,4.7,17.59,0.0,8.98,0.0,0.0,3.94
+Type 1: Local Bio-SNG surplus,Other 9 Type-1 provinces,53.62,10.83,152.32,92.27,36.35,0.0,0.0,0.95
+Type 2: Zero-Bio-SNG BECCS (0-inflow),Henan,58.26,11.77,0.0,116.18,0.0,11.77,0.0,0.0
+Type 2: Zero-Bio-SNG BECCS (0-inflow),Liaoning,16.86,3.41,0.0,60.1,0.0,3.41,0.0,0.0
+Type 2: Zero-Bio-SNG BECCS (0-inflow),Other 4 zero-inflow provinces,22.49,4.54,0.0,136.53,0.0,4.54,0.0,0.0
+Type 2: Zero-Bio-SNG BECCS (mixed),Guangdong,16.55,3.34,0.0,43.15,58.7,3.34,0.0,3.34
+Type 3: Interprovincial import hub,Qinghai,41.31,8.34,2.9,0.0,21.87,6.95,6.95,7.11
+Inactive provinces (<0.01 Mt e-SNG),Remaining 10 provinces,0.0,0.0,0.0,91.56,1.33,0.0,0.0,0.0
+National 31-province total,All 31 provinces,475.28,96.01,333.22,558.58,176.14,32.4,9.34,23.28

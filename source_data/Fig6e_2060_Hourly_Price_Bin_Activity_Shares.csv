@@ -1,0 +1,6 @@
+nodal_power_price_bin_USD_MWh,dac_esng_in_eSNG_DAC_pct,bio_esng_in_eSNG_Bio_pct,electrolyzer_load_in_eSNG_Bio_pct,basin_co2_storage_in_eSNG_Bio_pct
+<1,96.3,49.3,50.5,9.7
+"[1, 10)",1.0,6.7,5.3,2.4
+"[10, 20)",2.7,43.9,30.5,7.1
+"[20, 50)",0.0,0.1,8.2,24.7
+>=50,0.0,0.0,5.5,56.1

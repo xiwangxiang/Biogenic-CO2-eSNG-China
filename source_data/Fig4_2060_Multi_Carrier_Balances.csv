@@ -1,0 +1,4 @@
+scenario,biomass_tier1_Mt,biomass_tier2_Mt,biomass_tier3_Mt,biomass_biosng_ccs_Mt,biomass_beccs_pwr_Mt,biomass_beccs_h2_Mt,biomass_bio_h2_unab_Mt,co2_cap_biosng_Mt,co2_cap_beccs_pwr_Mt,co2_cap_beccs_h2_Mt,co2_cap_coal_ccs_Mt,co2_cap_dac_Mt,co2_sink_basin_storage_Mt,co2_sink_dac_esng_Mt,co2_sink_bio_esng_Mt,h2_sup_electrolysis_PWh,h2_sup_beccs_h2_PWh,h2_sup_bio_h2_unab_PWh,h2_sup_smr_PWh,h2_dem_exogenous_PWh,h2_dem_citygas_blend_PWh,h2_dem_dac_esng_PWh,h2_dem_bio_esng_PWh
+No-eSNG,258.03,209.93,257.75,456.22,189.25,67.72,12.52,496.42,306.58,109.71,32.11,0.0,944.82,0.0,0.0,0.872,0.173,0.032,0.044,1.092,0.029,0.0,0.0
+eSNG-DAC,252.79,209.54,257.32,451.21,188.2,67.72,12.52,490.97,304.88,109.71,30.95,7.78,937.66,6.63,0.0,0.914,0.173,0.032,0.043,1.092,0.029,0.041,0.0
+eSNG-Bio,238.66,150.98,273.12,306.22,283.6,61.2,11.73,333.22,459.44,99.14,0.0,0.0,795.8,0.0,96.01,1.512,0.157,0.03,0.021,1.092,0.033,0.0,0.594

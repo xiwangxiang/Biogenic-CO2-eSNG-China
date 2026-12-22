@@ -1,0 +1,13 @@
+month,vre_curt_No_eSNG_GWe,vre_curt_eSNG_DAC_GWe,vre_curt_eSNG_Bio_GWe,esng_cf_No_eSNG_pct,esng_cf_eSNG_DAC_pct,esng_cf_eSNG_Bio_pct,bio_co2_to_basin_No_eSNG_pct,bio_co2_to_basin_eSNG_DAC_pct,bio_co2_to_basin_eSNG_Bio_pct,power_price_No_eSNG_USD_MWh,power_price_eSNG_DAC_USD_MWh,power_price_eSNG_Bio_USD_MWh
+Jan,28,27,18,,9,8,100,100,98,68,68,66
+Feb,221,212,132,,99,86,100,100,75,2,2,11
+Mar,524,507,342,,100,100,100,100,64,0,0,1
+Apr,462,445,270,,100,100,100,100,65,0,0,1
+May,66,54,9,,100,84,100,100,79,15,15,27
+Jun,67,55,9,,100,84,100,100,79,15,15,27
+Jul,22,16,13,,53,19,100,100,95,56,56,45
+Aug,2,2,2,,0,1,100,100,100,84,84,80
+Sep,21,18,18,,17,5,100,100,99,78,78,72
+Oct,67,64,58,,22,7,100,100,98,65,65,60
+Nov,42,41,35,,11,4,100,100,99,68,68,64
+Dec,20,20,14,,0,2,100,100,99,79,79,78

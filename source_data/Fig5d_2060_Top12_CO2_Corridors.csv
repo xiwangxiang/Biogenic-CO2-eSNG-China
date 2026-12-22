@@ -1,0 +1,13 @@
+corridor_type,corridor,flow_No_eSNG_Mt,flow_eSNG_DAC_Mt,flow_eSNG_Bio_Mt
+Interprovincial trunk,HUN->GD,59.0,59.0,58.7
+Interprovincial trunk,HEB->SD,37.0,37.0,43.4
+Interprovincial trunk,GX->HAN,43.0,37.0,36.0
+Interprovincial trunk,GS->QH,34.0,34.0,21.9
+Interprovincial trunk,JX->GD,26.0,26.0,0.0
+Interprovincial trunk,SC->QH,12.0,12.0,0.0
+Interprovincial trunk,AH->SD,10.0,10.0,0.0
+Province-to-basin feeder,GD->Pearl River Mouth,125.6,125.6,98.5
+Province-to-basin feeder,XJ->Turpan-Hami,73.0,73.0,19.6
+Province-to-basin feeder,QH->Qaidam,50.0,49.5,16.5
+Province-to-basin feeder,SD->Subei,44.0,44.0,0.0
+Province-to-basin feeder,HUB->Hehuai,26.0,25.0,0.0
