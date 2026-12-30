@@ -1,0 +1,12 @@
+# Track only the files in the public package.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/model_extension/
+!/model_extension/origin_tracked_co2_constraints.jl
+!/scripts/
+!/scripts/check_results.py
+!/source_data/
+!/source_data/national.csv
+!/source_data/carbon_2060.csv
